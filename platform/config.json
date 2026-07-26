@@ -1,8 +1,0 @@
-{
-  "logging": {
-    "level": "debug"
-  },
-  "main": {
-    "message": "Hello from config file"
-  }
-}
